@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 246" width="1100" height="246">
+<rect width="1100" height="246" rx="18" fill="#091e31"/>
+<g font-family="Arial,sans-serif"><text x="50" y="60" fill="#53e2cd" font-size="16" letter-spacing="4">COMPUTER ENGINEER</text>
+<text x="46" y="140" fill="white" font-weight="bold" font-size="70">Ömer Altay</text>
+<text x="50" y="196" fill="#c3dbe8" font-size="24">Campus networks · IT management · Computer vision</text></g>
+<g fill="none" stroke="#38c8c0" stroke-width="2"><path d="M750 123L838 44H964L1040 123 964 202H838Z M838 44L964 202V44L838 202V44 M750 123H1040" opacity=".6"/>
+<g fill="#102f49"><circle cx="750" cy="123" r="9"/><circle cx="1040" cy="123" r="9"/><circle cx="838" cy="44" r="9"/><circle cx="838" cy="202" r="9"/><circle cx="964" cy="44" r="9"/><circle cx="964" cy="202" r="9"/></g><circle cx="901" cy="123" r="29" fill="#091e31"/><circle cx="901" cy="123" r="12" fill="#56edd0"/></g></svg>
