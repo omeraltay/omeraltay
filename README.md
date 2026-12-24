@@ -1,8 +1,7 @@
 ![Ömer Altay • Computer Engineer](https://raw.githubusercontent.com/omeraltay/omeraltay/main/banner.svg)
 
-I designed and built the university-wide network at **Necmettin Erbakan University**, including its fiber-optic backbone. My engineering work spans campus connectivity, firewall administration, systems and information security.
-
-I hold a computer engineering position at the university and currently serve as **School Secretary at KOSB Vocational School**. I previously led the university’s IT branch.
+I previously served as a Branch Manager at the Information Technology Department of Necmettin Erbakan University. 
+Currently, I hold the position of College Secretary at KOSB Vocational School. I am a Computer Engineer, and my area of ​​expertise is network administration.
 
 ### Graduate research
 
